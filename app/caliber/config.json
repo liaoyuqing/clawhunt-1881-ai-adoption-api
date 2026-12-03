@@ -1,0 +1,36 @@
+{
+  "caliber_version": "cal-2026.11",
+  "low_adoption_rate_threshold": 0.3,
+  "low_adoption_consecutive_months": 2,
+  "sites": ["site-001", "site-002"],
+  "features": [
+    {
+      "feature_code": "knowledge_qa",
+      "feature_name": "知识问答",
+      "review_source": "S5-GW",
+      "qa_log_source": "S3-KB",
+      "extra_metric_codes": ["AI_REFUSAL_RATE", "AI_USEFUL_RATE"]
+    },
+    {
+      "feature_code": "support_chat",
+      "feature_name": "智能客服",
+      "review_source": "S5-GW",
+      "qa_log_source": null,
+      "extra_metric_codes": ["AI_ESCALATION_RATE"]
+    },
+    {
+      "feature_code": "supply_demand_extract",
+      "feature_name": "供需抽取",
+      "review_source": "S3-MATCH",
+      "qa_log_source": null,
+      "extra_metric_codes": []
+    },
+    {
+      "feature_code": "match_recommend",
+      "feature_name": "匹配推荐",
+      "review_source": "S3-MATCH",
+      "qa_log_source": null,
+      "extra_metric_codes": []
+    }
+  ]
+}

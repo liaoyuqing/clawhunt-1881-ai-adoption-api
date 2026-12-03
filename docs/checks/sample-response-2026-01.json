@@ -1,0 +1,488 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "site_id": "site-001",
+    "period": "2026-01",
+    "caliber_version": "cal-2026.11",
+    "caliber_codes": [
+      "AI_ADOPTED_COUNT",
+      "AI_ADOPTION_RATE",
+      "AI_EDIT_RATIO_MEDIAN",
+      "AI_ESCALATION_RATE",
+      "AI_OUTPUT_COUNT",
+      "AI_REFUSAL_RATE",
+      "AI_REJECTED_COUNT",
+      "AI_REJECTION_REASON_DIST",
+      "AI_USEFUL_RATE"
+    ],
+    "thresholds": {
+      "low_adoption_rate": 0.3,
+      "low_adoption_consecutive_months": 2
+    },
+    "data_status": "complete",
+    "missing_sources": [],
+    "features": [
+      {
+        "feature_code": "knowledge_qa",
+        "feature_name": "知识问答",
+        "review_source": "S5-GW",
+        "qa_log_source": "S3-KB",
+        "metrics": {
+          "AI_OUTPUT_COUNT": 4,
+          "AI_ADOPTED_COUNT": 3,
+          "AI_ADOPTION_RATE": 0.75,
+          "AI_EDIT_RATIO_MEDIAN": 0.2,
+          "AI_REJECTED_COUNT": 1,
+          "AI_REJECTION_REASON_DIST": [
+            {
+              "reason": "出处不完整",
+              "count": 1,
+              "ratio": 1.0
+            }
+          ],
+          "AI_REFUSAL_RATE": 0.2,
+          "AI_USEFUL_RATE": 0.6
+        },
+        "flag": null,
+        "flags": [],
+        "low_adoption_detail": {
+          "threshold": 0.3,
+          "consecutive_months_required": 2,
+          "consecutive_months_below": 0,
+          "months_below": [],
+          "flag": null
+        },
+        "data_status": "complete",
+        "missing_sources": []
+      },
+      {
+        "feature_code": "support_chat",
+        "feature_name": "智能客服",
+        "review_source": "S5-GW",
+        "qa_log_source": null,
+        "metrics": {
+          "AI_OUTPUT_COUNT": 4,
+          "AI_ADOPTED_COUNT": 2,
+          "AI_ADOPTION_RATE": 0.5,
+          "AI_EDIT_RATIO_MEDIAN": 0.1,
+          "AI_REJECTED_COUNT": 2,
+          "AI_REJECTION_REASON_DIST": [
+            {
+              "reason": "超出服务范围",
+              "count": 1,
+              "ratio": 0.5
+            },
+            {
+              "reason": "转人工原因不匹配",
+              "count": 1,
+              "ratio": 0.5
+            }
+          ],
+          "AI_ESCALATION_RATE": 0.25
+        },
+        "flag": null,
+        "flags": [],
+        "low_adoption_detail": {
+          "threshold": 0.3,
+          "consecutive_months_required": 2,
+          "consecutive_months_below": 0,
+          "months_below": [],
+          "flag": null
+        },
+        "data_status": "complete",
+        "missing_sources": []
+      },
+      {
+        "feature_code": "supply_demand_extract",
+        "feature_name": "供需抽取",
+        "review_source": "S3-MATCH",
+        "qa_log_source": null,
+        "metrics": {
+          "AI_OUTPUT_COUNT": 4,
+          "AI_ADOPTED_COUNT": 3,
+          "AI_ADOPTION_RATE": 0.75,
+          "AI_EDIT_RATIO_MEDIAN": 0.25,
+          "AI_REJECTED_COUNT": 1,
+          "AI_REJECTION_REASON_DIST": [
+            {
+              "reason": "字段缺失",
+              "count": 1,
+              "ratio": 1.0
+            }
+          ]
+        },
+        "flag": null,
+        "flags": [],
+        "low_adoption_detail": {
+          "threshold": 0.3,
+          "consecutive_months_required": 2,
+          "consecutive_months_below": 0,
+          "months_below": [],
+          "flag": null
+        },
+        "data_status": "complete",
+        "missing_sources": []
+      },
+      {
+        "feature_code": "match_recommend",
+        "feature_name": "匹配推荐",
+        "review_source": "S3-MATCH",
+        "qa_log_source": null,
+        "metrics": {
+          "AI_OUTPUT_COUNT": 6,
+          "AI_ADOPTED_COUNT": 4,
+          "AI_ADOPTION_RATE": 0.6667,
+          "AI_EDIT_RATIO_MEDIAN": 0.2916,
+          "AI_REJECTED_COUNT": 2,
+          "AI_REJECTION_REASON_DIST": [
+            {
+              "reason": "信息不足",
+              "count": 1,
+              "ratio": 0.5
+            },
+            {
+              "reason": "资质不足",
+              "count": 1,
+              "ratio": 0.5
+            }
+          ]
+        },
+        "flag": null,
+        "flags": [],
+        "low_adoption_detail": {
+          "threshold": 0.3,
+          "consecutive_months_required": 2,
+          "consecutive_months_below": 0,
+          "months_below": [],
+          "flag": null
+        },
+        "data_status": "complete",
+        "missing_sources": []
+      }
+    ],
+    "trend": [
+      {
+        "period": "2025-08",
+        "features": [
+          {
+            "feature_code": "knowledge_qa",
+            "feature_name": "知识问答",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "support_chat",
+            "feature_name": "智能客服",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "supply_demand_extract",
+            "feature_name": "供需抽取",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "match_recommend",
+            "feature_name": "匹配推荐",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          }
+        ]
+      },
+      {
+        "period": "2025-09",
+        "features": [
+          {
+            "feature_code": "knowledge_qa",
+            "feature_name": "知识问答",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "support_chat",
+            "feature_name": "智能客服",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "supply_demand_extract",
+            "feature_name": "供需抽取",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "match_recommend",
+            "feature_name": "匹配推荐",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          }
+        ]
+      },
+      {
+        "period": "2025-10",
+        "features": [
+          {
+            "feature_code": "knowledge_qa",
+            "feature_name": "知识问答",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "support_chat",
+            "feature_name": "智能客服",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "supply_demand_extract",
+            "feature_name": "供需抽取",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "match_recommend",
+            "feature_name": "匹配推荐",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          }
+        ]
+      },
+      {
+        "period": "2025-11",
+        "features": [
+          {
+            "feature_code": "knowledge_qa",
+            "feature_name": "知识问答",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "support_chat",
+            "feature_name": "智能客服",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "supply_demand_extract",
+            "feature_name": "供需抽取",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "match_recommend",
+            "feature_name": "匹配推荐",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 0,
+              "AI_ADOPTED_COUNT": 0,
+              "AI_ADOPTION_RATE": null,
+              "AI_EDIT_RATIO_MEDIAN": null
+            },
+            "flag": null,
+            "data_status": "complete"
+          }
+        ]
+      },
+      {
+        "period": "2025-12",
+        "features": [
+          {
+            "feature_code": "knowledge_qa",
+            "feature_name": "知识问答",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 5,
+              "AI_ADOPTED_COUNT": 4,
+              "AI_ADOPTION_RATE": 0.8,
+              "AI_EDIT_RATIO_MEDIAN": 0.2
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "support_chat",
+            "feature_name": "智能客服",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 4,
+              "AI_ADOPTED_COUNT": 2,
+              "AI_ADOPTION_RATE": 0.5,
+              "AI_EDIT_RATIO_MEDIAN": 0.1
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "supply_demand_extract",
+            "feature_name": "供需抽取",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 4,
+              "AI_ADOPTED_COUNT": 3,
+              "AI_ADOPTION_RATE": 0.75,
+              "AI_EDIT_RATIO_MEDIAN": 0.25
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "match_recommend",
+            "feature_name": "匹配推荐",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 6,
+              "AI_ADOPTED_COUNT": 4,
+              "AI_ADOPTION_RATE": 0.6667,
+              "AI_EDIT_RATIO_MEDIAN": 0.2916
+            },
+            "flag": null,
+            "data_status": "complete"
+          }
+        ]
+      },
+      {
+        "period": "2026-01",
+        "features": [
+          {
+            "feature_code": "knowledge_qa",
+            "feature_name": "知识问答",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 4,
+              "AI_ADOPTED_COUNT": 3,
+              "AI_ADOPTION_RATE": 0.75,
+              "AI_EDIT_RATIO_MEDIAN": 0.2
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "support_chat",
+            "feature_name": "智能客服",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 4,
+              "AI_ADOPTED_COUNT": 2,
+              "AI_ADOPTION_RATE": 0.5,
+              "AI_EDIT_RATIO_MEDIAN": 0.1
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "supply_demand_extract",
+            "feature_name": "供需抽取",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 4,
+              "AI_ADOPTED_COUNT": 3,
+              "AI_ADOPTION_RATE": 0.75,
+              "AI_EDIT_RATIO_MEDIAN": 0.25
+            },
+            "flag": null,
+            "data_status": "complete"
+          },
+          {
+            "feature_code": "match_recommend",
+            "feature_name": "匹配推荐",
+            "metrics": {
+              "AI_OUTPUT_COUNT": 6,
+              "AI_ADOPTED_COUNT": 4,
+              "AI_ADOPTION_RATE": 0.6667,
+              "AI_EDIT_RATIO_MEDIAN": 0.2916
+            },
+            "flag": null,
+            "data_status": "complete"
+          }
+        ]
+      }
+    ],
+    "trend_months": 6,
+    "cache": "miss"
+  },
+  "request_id": "req-fb472ebc64b8452b87d7ba9c04f2c8a7"
+}

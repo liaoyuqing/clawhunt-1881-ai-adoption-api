@@ -1,0 +1,75 @@
+# 反向对照运行记录
+
+目的：证明验收用例能抓到人为注入的缺陷（而不是「未崩」即算通过）。
+方式：工程复制到临时目录 -> 注入缺陷 -> 跑指定用例 -> 期望用例失败（退出码非 0）。
+工作目录中的工程不受影响。
+
+== 基线（未注入缺陷） ==
+命令: python -m pytest -q
+退出码: 0
+结果: ..........................................                               [100%]
+
+== 注入缺陷: ac1-edit-ratio-mean ==
+验收标准: AC1
+注入内容: 把修改幅度中位数改成平均值（应得 0.2916，实得 0.2708）
+受影响文件: app/caliber/metrics.py
+执行命令: python -m pytest -q tests/test_ac1_manual_metrics.py
+退出码: 1
+断言命中: 是
+判定: 用例变红且为断言失败（符合预期，说明该检查能抓到此缺陷）
+输出: FAILED tests/test_ac1_manual_metrics.py::test_ac1_metrics_match_manual_calculation[2026-06-support_chat-expected2]
+输出: FAILED tests/test_ac1_manual_metrics.py::test_ac1_metrics_match_manual_calculation[2026-03-support_chat-expected3]
+输出: FAILED tests/test_ac1_manual_metrics.py::test_ac1_metrics_match_manual_calculation[2026-01-match_recommend-expected7]
+
+== 注入缺陷: ac1-adoption-rate-always-one ==
+验收标准: AC1
+注入内容: 把采纳率固定为 1.0（掩盖真实的采纳数与输出数差异）
+受影响文件: app/caliber/metrics.py
+执行命令: python -m pytest -q tests/test_ac1_manual_metrics.py
+退出码: 1
+断言命中: 是
+判定: 用例变红且为断言失败（符合预期，说明该检查能抓到此缺陷）
+输出: FAILED tests/test_ac1_manual_metrics.py::test_ac1_metrics_match_manual_calculation[2026-01-match_recommend-expected7]
+输出: FAILED tests/test_ac1_manual_metrics.py::test_ac1_adoption_rate_is_consistent_with_counts
+输出: FAILED tests/test_ac1_manual_metrics.py::test_ac1_trend_covers_six_months - a...
+
+== 注入缺陷: ac2-never-flag ==
+验收标准: AC2
+注入内容: 把连续低采纳所需月数改成 999，使 low_adoption 永远不触发
+受影响文件: app/service/ai_adoption.py
+执行命令: python -m pytest -q tests/test_ac2_low_adoption_flag.py
+退出码: 1
+断言命中: 是
+判定: 用例变红且为断言失败（符合预期，说明该检查能抓到此缺陷）
+输出: =========================== short test summary info ===========================
+输出: FAILED tests/test_ac2_low_adoption_flag.py::test_ac2_supply_demand_extract_flagged_low_adoption
+输出: FAILED tests/test_ac2_low_adoption_flag.py::test_ac2_threshold_override_from_env
+
+== 注入缺陷: ac3-hide-missing-source ==
+验收标准: AC3
+注入内容: 上游不可用时仍标记为可用，隐藏缺失来源并返回空数据
+受影响文件: app/service/ai_adoption.py
+执行命令: python -m pytest -q tests/test_ac3_partial_data.py
+退出码: 1
+断言命中: 是
+判定: 用例变红且为断言失败（符合预期，说明该检查能抓到此缺陷）
+输出: FAILED tests/test_ac3_partial_data.py::test_ac3_s5_gw_unavailable_returns_partial_data
+输出: FAILED tests/test_ac3_partial_data.py::test_ac3_all_sources_unavailable_still_returns_200
+输出: FAILED tests/test_ac3_partial_data.py::test_ac3_degraded_result_is_not_cached
+
+== 注入缺陷: auth-skip-permission ==
+验收标准: 权限
+注入内容: 去掉站点越权校验，使无权限主体也能读取其它站点数据
+受影响文件: app/main.py
+执行命令: python -m pytest -q tests/test_envelope_and_auth.py
+退出码: 1
+断言命中: 是
+判定: 用例变红且为断言失败（符合预期，说明该检查能抓到此缺陷）
+输出: tests\test_envelope_and_auth.py:53: AssertionError
+输出: =========================== short test summary info ===========================
+输出: FAILED tests/test_envelope_and_auth.py::test_actor_cannot_read_other_site - a...
+
+== 总结 ==
+注入缺陷数: 5
+全部被对应用例抓到: 是
+

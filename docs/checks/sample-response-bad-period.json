@@ -1,0 +1,6 @@
+{
+  "code": 40001,
+  "message": "period 必须形如 YYYY-MM",
+  "data": null,
+  "request_id": "req-050c905be9fb43598b21da44e23d4e07"
+}

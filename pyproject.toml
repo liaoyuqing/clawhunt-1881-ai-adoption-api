@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-adoption-dashboard-api"
+version = "0.1.0"
+description = "运营管理平台 · 管理驾驶舱 AI 采纳率面板聚合接口"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.115.6",
+    "uvicorn==0.34.0",
+    "pydantic==2.10.4",
+    "httpx==0.28.1",
+    "redis==5.2.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.4"]
+
+[tool.setuptools]
+packages = ["app", "app.caliber", "app.cache", "app.upstream", "app.service"]
+
+[tool.setuptools.package-data]
+"app.caliber" = ["config.json"]

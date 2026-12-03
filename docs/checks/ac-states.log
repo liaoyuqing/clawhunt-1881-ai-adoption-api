@@ -1,0 +1,39 @@
+AC编号|状态项|期望值|实测值|证据文件
+AC1|知识问答 2026-06 采纳率|0.8|0.8|docs/checks/sample-response-2026-06.json
+AC1|知识问答 2026-06 输出数|5|5|docs/checks/sample-response-2026-06.json
+AC1|知识问答 2026-06 采纳数|4|4|docs/checks/sample-response-2026-06.json
+AC1|知识问答 2026-06 修改幅度中位数|0.2|0.2|docs/checks/sample-response-2026-06.json
+AC1|知识问答 2026-06 拒答率|0.2|0.2|docs/checks/sample-response-2026-06.json
+AC1|知识问答 2026-06 有用率|0.6|0.6|docs/checks/sample-response-2026-06.json
+AC1|智能客服 2026-06 采纳率|0.75|0.75|docs/checks/sample-response-2026-06.json
+AC1|智能客服 2026-06 修改幅度中位数|0.2|0.2|docs/checks/sample-response-2026-06.json
+AC1|智能客服 2026-06 升级人工率|0.25|0.25|docs/checks/sample-response-2026-06.json
+AC1|供需抽取 2026-06 采纳率|0.2|0.2|docs/checks/sample-response-2026-06.json
+AC1|供需抽取 2026-06 修改幅度中位数|0.25|0.25|docs/checks/sample-response-2026-06.json
+AC1|供需抽取 2026-05 采纳率|0.0|0.0|docs/checks/sample-response-2026-05.json
+AC1|供需抽取 2026-05 修改幅度中位数|None|None|docs/checks/sample-response-2026-05.json
+AC1|匹配推荐 2026-01 采纳率|0.6667|0.6667|docs/checks/sample-response-2026-01.json
+AC1|匹配推荐 2026-01 修改幅度中位数|0.2916|0.2916|docs/checks/sample-response-2026-01.json
+AC1|驳回原因分布 供需抽取 2026-06|字段缺失:2,分类错误:1,数量异常:1|字段缺失:2,分类错误:1,数量异常:1|docs/checks/sample-response-2026-06.json
+AC1|近 6 个月趋势覆盖 2026-01 至 2026-06|6|6|docs/checks/sample-response-2026-06.json
+AC2|供需抽取 low_adoption 标记|low_adoption|low_adoption|docs/checks/sample-response-2026-06.json
+AC2|连续低于阈值月数|2|2|docs/checks/sample-response-2026-06.json
+AC2|低采纳阈值取自口径库|0.3|0.3|docs/checks/sample-response-2026-06.json
+AC2|连续月数要求取自口径库|2|2|docs/checks/sample-response-2026-06.json
+AC2|知识问答不触发 low_adoption|None|None|docs/checks/sample-response-2026-06.json
+AC3|复核队列不可用时 HTTP 状态|200|200|docs/checks/sample-response-partial-s5gw-down.json
+AC3|缺失来源标识|缺失 S5-GW|缺失 S5-GW|docs/checks/sample-response-partial-s5gw-down.json
+AC3|受影响功能标注|knowledge_qa,support_chat|knowledge_qa,support_chat|docs/checks/sample-response-partial-s5gw-down.json
+AC3|不可用来源对应指标置空|AI_OUTPUT_COUNT=None|None|docs/checks/sample-response-partial-s5gw-down.json
+AC3|未受影响功能照常返回|AI_OUTPUT_COUNT=5|5|docs/checks/sample-response-partial-s5gw-down.json
+AC3|整体数据状态|partial|partial|docs/checks/sample-response-partial-s5gw-down.json
+接口|统一响应信封 code|0|0|docs/checks/sample-response-2026-06.json
+接口|越权访问 HTTP 状态|403|403|docs/checks/sample-response-forbidden.json
+接口|越权访问错误码|40300|40300|docs/checks/sample-response-forbidden.json
+接口|非法统计月份 HTTP 状态|400|400|docs/checks/sample-response-bad-period.json
+接口|非法统计月份错误码|40001|40001|docs/checks/sample-response-bad-period.json
+接口|缓存首次命中标记|miss|miss|docs/checks/sample-response-2026-06.json
+AC1|知识问答 2026-01 采纳率|0.75|0.75|docs/checks/sample-response-2026-01.json
+AC1|知识问答 2026-01 修改幅度中位数|0.2|0.2|docs/checks/sample-response-2026-01.json
+用例|全量用例通过数|42|42|docs/checks/pytest-run.log
+用例|全量用例退出码|0|0|docs/checks/pytest-run.log

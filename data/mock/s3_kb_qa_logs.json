@@ -1,0 +1,636 @@
+{
+  "source_code": "S3-KB",
+  "note": "虚构数据：知识库问答日志样例。",
+  "items": [
+    {
+      "log_id": "qa-2025-12-01",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2025-12",
+      "refused": true,
+      "useful": false,
+      "created_at": "2025-12-18T10:00:00Z"
+    },
+    {
+      "log_id": "qa-2025-12-02",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2025-12",
+      "refused": false,
+      "useful": true,
+      "created_at": "2025-12-18T10:01:00Z"
+    },
+    {
+      "log_id": "qa-2025-12-03",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2025-12",
+      "refused": false,
+      "useful": true,
+      "created_at": "2025-12-18T10:02:00Z"
+    },
+    {
+      "log_id": "qa-2025-12-04",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2025-12",
+      "refused": false,
+      "useful": true,
+      "created_at": "2025-12-18T10:03:00Z"
+    },
+    {
+      "log_id": "qa-2025-12-05",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2025-12",
+      "refused": false,
+      "useful": true,
+      "created_at": "2025-12-18T10:04:00Z"
+    },
+    {
+      "log_id": "qa-2025-12-06",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2025-12",
+      "refused": false,
+      "useful": true,
+      "created_at": "2025-12-18T10:05:00Z"
+    },
+    {
+      "log_id": "qa-2025-12-07",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2025-12",
+      "refused": false,
+      "useful": false,
+      "created_at": "2025-12-18T10:06:00Z"
+    },
+    {
+      "log_id": "qa-2025-12-08",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2025-12",
+      "refused": false,
+      "useful": false,
+      "created_at": "2025-12-18T10:07:00Z"
+    },
+    {
+      "log_id": "qa-2025-12-09",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2025-12",
+      "refused": false,
+      "useful": false,
+      "created_at": "2025-12-18T10:08:00Z"
+    },
+    {
+      "log_id": "qa-2025-12-10",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2025-12",
+      "refused": false,
+      "useful": false,
+      "created_at": "2025-12-18T10:09:00Z"
+    },
+    {
+      "log_id": "qa-2026-01-01",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-01",
+      "refused": true,
+      "useful": false,
+      "created_at": "2026-01-18T10:00:00Z"
+    },
+    {
+      "log_id": "qa-2026-01-02",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-01",
+      "refused": true,
+      "useful": false,
+      "created_at": "2026-01-18T10:01:00Z"
+    },
+    {
+      "log_id": "qa-2026-01-03",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-01",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-01-18T10:02:00Z"
+    },
+    {
+      "log_id": "qa-2026-01-04",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-01",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-01-18T10:03:00Z"
+    },
+    {
+      "log_id": "qa-2026-01-05",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-01",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-01-18T10:04:00Z"
+    },
+    {
+      "log_id": "qa-2026-01-06",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-01",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-01-18T10:05:00Z"
+    },
+    {
+      "log_id": "qa-2026-01-07",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-01",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-01-18T10:06:00Z"
+    },
+    {
+      "log_id": "qa-2026-01-08",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-01",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-01-18T10:07:00Z"
+    },
+    {
+      "log_id": "qa-2026-01-09",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-01",
+      "refused": false,
+      "useful": false,
+      "created_at": "2026-01-18T10:08:00Z"
+    },
+    {
+      "log_id": "qa-2026-01-10",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-01",
+      "refused": false,
+      "useful": false,
+      "created_at": "2026-01-18T10:09:00Z"
+    },
+    {
+      "log_id": "qa-2026-02-01",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-02",
+      "refused": true,
+      "useful": false,
+      "created_at": "2026-02-18T10:00:00Z"
+    },
+    {
+      "log_id": "qa-2026-02-02",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-02",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-02-18T10:01:00Z"
+    },
+    {
+      "log_id": "qa-2026-02-03",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-02",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-02-18T10:02:00Z"
+    },
+    {
+      "log_id": "qa-2026-02-04",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-02",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-02-18T10:03:00Z"
+    },
+    {
+      "log_id": "qa-2026-02-05",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-02",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-02-18T10:04:00Z"
+    },
+    {
+      "log_id": "qa-2026-02-06",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-02",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-02-18T10:05:00Z"
+    },
+    {
+      "log_id": "qa-2026-02-07",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-02",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-02-18T10:06:00Z"
+    },
+    {
+      "log_id": "qa-2026-02-08",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-02",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-02-18T10:07:00Z"
+    },
+    {
+      "log_id": "qa-2026-02-09",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-02",
+      "refused": false,
+      "useful": false,
+      "created_at": "2026-02-18T10:08:00Z"
+    },
+    {
+      "log_id": "qa-2026-02-10",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-02",
+      "refused": false,
+      "useful": false,
+      "created_at": "2026-02-18T10:09:00Z"
+    },
+    {
+      "log_id": "qa-2026-03-01",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-03",
+      "refused": true,
+      "useful": false,
+      "created_at": "2026-03-18T10:00:00Z"
+    },
+    {
+      "log_id": "qa-2026-03-02",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-03",
+      "refused": true,
+      "useful": false,
+      "created_at": "2026-03-18T10:01:00Z"
+    },
+    {
+      "log_id": "qa-2026-03-03",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-03",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-03-18T10:02:00Z"
+    },
+    {
+      "log_id": "qa-2026-03-04",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-03",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-03-18T10:03:00Z"
+    },
+    {
+      "log_id": "qa-2026-03-05",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-03",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-03-18T10:04:00Z"
+    },
+    {
+      "log_id": "qa-2026-03-06",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-03",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-03-18T10:05:00Z"
+    },
+    {
+      "log_id": "qa-2026-03-07",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-03",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-03-18T10:06:00Z"
+    },
+    {
+      "log_id": "qa-2026-03-08",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-03",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-03-18T10:07:00Z"
+    },
+    {
+      "log_id": "qa-2026-03-09",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-03",
+      "refused": false,
+      "useful": false,
+      "created_at": "2026-03-18T10:08:00Z"
+    },
+    {
+      "log_id": "qa-2026-03-10",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-03",
+      "refused": false,
+      "useful": false,
+      "created_at": "2026-03-18T10:09:00Z"
+    },
+    {
+      "log_id": "qa-2026-04-01",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-04",
+      "refused": true,
+      "useful": false,
+      "created_at": "2026-04-18T10:00:00Z"
+    },
+    {
+      "log_id": "qa-2026-04-02",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-04",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-04-18T10:01:00Z"
+    },
+    {
+      "log_id": "qa-2026-04-03",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-04",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-04-18T10:02:00Z"
+    },
+    {
+      "log_id": "qa-2026-04-04",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-04",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-04-18T10:03:00Z"
+    },
+    {
+      "log_id": "qa-2026-04-05",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-04",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-04-18T10:04:00Z"
+    },
+    {
+      "log_id": "qa-2026-04-06",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-04",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-04-18T10:05:00Z"
+    },
+    {
+      "log_id": "qa-2026-04-07",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-04",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-04-18T10:06:00Z"
+    },
+    {
+      "log_id": "qa-2026-04-08",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-04",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-04-18T10:07:00Z"
+    },
+    {
+      "log_id": "qa-2026-04-09",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-04",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-04-18T10:08:00Z"
+    },
+    {
+      "log_id": "qa-2026-04-10",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-04",
+      "refused": false,
+      "useful": false,
+      "created_at": "2026-04-18T10:09:00Z"
+    },
+    {
+      "log_id": "qa-2026-05-01",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-05",
+      "refused": true,
+      "useful": false,
+      "created_at": "2026-05-18T10:00:00Z"
+    },
+    {
+      "log_id": "qa-2026-05-02",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-05",
+      "refused": true,
+      "useful": false,
+      "created_at": "2026-05-18T10:01:00Z"
+    },
+    {
+      "log_id": "qa-2026-05-03",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-05",
+      "refused": true,
+      "useful": false,
+      "created_at": "2026-05-18T10:02:00Z"
+    },
+    {
+      "log_id": "qa-2026-05-04",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-05",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-05-18T10:03:00Z"
+    },
+    {
+      "log_id": "qa-2026-05-05",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-05",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-05-18T10:04:00Z"
+    },
+    {
+      "log_id": "qa-2026-05-06",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-05",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-05-18T10:05:00Z"
+    },
+    {
+      "log_id": "qa-2026-05-07",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-05",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-05-18T10:06:00Z"
+    },
+    {
+      "log_id": "qa-2026-05-08",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-05",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-05-18T10:07:00Z"
+    },
+    {
+      "log_id": "qa-2026-05-09",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-05",
+      "refused": false,
+      "useful": false,
+      "created_at": "2026-05-18T10:08:00Z"
+    },
+    {
+      "log_id": "qa-2026-05-10",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-05",
+      "refused": false,
+      "useful": false,
+      "created_at": "2026-05-18T10:09:00Z"
+    },
+    {
+      "log_id": "qa-2026-06-01",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-06",
+      "refused": true,
+      "useful": false,
+      "created_at": "2026-06-18T10:00:00Z"
+    },
+    {
+      "log_id": "qa-2026-06-02",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-06",
+      "refused": true,
+      "useful": false,
+      "created_at": "2026-06-18T10:01:00Z"
+    },
+    {
+      "log_id": "qa-2026-06-03",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-06",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-06-18T10:02:00Z"
+    },
+    {
+      "log_id": "qa-2026-06-04",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-06",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-06-18T10:03:00Z"
+    },
+    {
+      "log_id": "qa-2026-06-05",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-06",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-06-18T10:04:00Z"
+    },
+    {
+      "log_id": "qa-2026-06-06",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-06",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-06-18T10:05:00Z"
+    },
+    {
+      "log_id": "qa-2026-06-07",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-06",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-06-18T10:06:00Z"
+    },
+    {
+      "log_id": "qa-2026-06-08",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-06",
+      "refused": false,
+      "useful": true,
+      "created_at": "2026-06-18T10:07:00Z"
+    },
+    {
+      "log_id": "qa-2026-06-09",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-06",
+      "refused": false,
+      "useful": false,
+      "created_at": "2026-06-18T10:08:00Z"
+    },
+    {
+      "log_id": "qa-2026-06-10",
+      "site_id": "site-001",
+      "feature_code": "knowledge_qa",
+      "period": "2026-06",
+      "refused": false,
+      "useful": false,
+      "created_at": "2026-06-18T10:09:00Z"
+    }
+  ]
+}
