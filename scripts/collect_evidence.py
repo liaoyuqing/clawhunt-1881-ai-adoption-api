@@ -271,12 +271,12 @@ def build_ac_states(samples: list[tuple[str, str, int, dict]], pytest_rc: int, p
         + "|docs/checks/sample-response-partial-s5gw-down.json"
     )
     rows.append(
-        "AC3|不可用来源对应指标置空|AI_OUTPUT_COUNT=None|"
+        "AC3|不可用来源对应指标 AI_OUTPUT_COUNT 置空|None|"
         + str(metric(degraded, "knowledge_qa", "AI_OUTPUT_COUNT"))
         + "|docs/checks/sample-response-partial-s5gw-down.json"
     )
     rows.append(
-        "AC3|未受影响功能照常返回|AI_OUTPUT_COUNT=5|"
+        "AC3|未受影响功能 supply_demand_extract 的 AI_OUTPUT_COUNT|5|"
         + str(metric(degraded, "supply_demand_extract", "AI_OUTPUT_COUNT"))
         + "|docs/checks/sample-response-partial-s5gw-down.json"
     )

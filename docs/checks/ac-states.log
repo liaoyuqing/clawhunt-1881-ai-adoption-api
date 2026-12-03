@@ -24,8 +24,8 @@ AC2|知识问答不触发 low_adoption|None|None|docs/checks/sample-response-202
 AC3|复核队列不可用时 HTTP 状态|200|200|docs/checks/sample-response-partial-s5gw-down.json
 AC3|缺失来源标识|缺失 S5-GW|缺失 S5-GW|docs/checks/sample-response-partial-s5gw-down.json
 AC3|受影响功能标注|knowledge_qa,support_chat|knowledge_qa,support_chat|docs/checks/sample-response-partial-s5gw-down.json
-AC3|不可用来源对应指标置空|AI_OUTPUT_COUNT=None|None|docs/checks/sample-response-partial-s5gw-down.json
-AC3|未受影响功能照常返回|AI_OUTPUT_COUNT=5|5|docs/checks/sample-response-partial-s5gw-down.json
+AC3|不可用来源对应指标 AI_OUTPUT_COUNT 置空|None|None|docs/checks/sample-response-partial-s5gw-down.json
+AC3|未受影响功能 supply_demand_extract 的 AI_OUTPUT_COUNT|5|5|docs/checks/sample-response-partial-s5gw-down.json
 AC3|整体数据状态|partial|partial|docs/checks/sample-response-partial-s5gw-down.json
 接口|统一响应信封 code|0|0|docs/checks/sample-response-2026-06.json
 接口|越权访问 HTTP 状态|403|403|docs/checks/sample-response-forbidden.json
